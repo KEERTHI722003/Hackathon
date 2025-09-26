@@ -1,63 +1,98 @@
-Hackathon Problem – 12
-Theme: Heritage & Culture / AR-VR / Tourism Tech
-Problem Statement:
-AR-Based Cultural Heritage Preservation Platform
-Problem Explanation:
-India has an incredibly rich and diverse cultural heritage — monuments, temples, palaces,
-traditional crafts, and oral stories.
-Unfortunately, many of these are:
- Deteriorating due to weather, pollution, and lack of maintenance.
- Under-documented, with little to no digital preservation.
- Inaccessible for people living far from heritage sites or with physical disabilities.
-There is a growing need for technology-driven solutions that preserve this heritage digitally
-while making it accessible to students, researchers, tourists, and the global audience.
-Your task is to design an Augmented Reality (AR) platform that:
- Digitally preserves monuments, art, artifacts, and cultural traditions.
- Allows users to explore them virtually in 3D/AR on their phones or AR headsets.
- Provides historical context, stories, and guided experiences using AI narration.
- Encourages engagement with local artisans and tourism through virtual tours and
-commerce.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Heritage Website</title>
+<style>
+/* Base styles */
+body { font-family: Arial, sans-serif; margin:0; padding:0; text-align:center; background:#fdfcf7; }
+h1, h2 { color:#3c3c94; margin-bottom:20px; }
+section { padding:2rem 1rem; }
+video, iframe, .mySlides img { border-radius:10px; max-width:100%; height:auto; }
 
-Level 1 – Research & Understanding (2–3 Hours)
+/* Slideshow container */
+.slideshow-container { max-width:800px; margin:auto; position:relative; border-radius:10px; overflow:hidden; }
+.mySlides { display:none; }
+.caption { position:absolute; bottom:20px; left:0; right:0; text-align:center; color:white; font-weight:bold; font-size:1.2rem; background:rgba(0,0,0,0.4); padding:10px; border-radius:5px; }
 
-Team Tasks:
- Research endangered heritage sites, crafts, or monuments in India.
- Explore existing AR/VR heritage solutions (Google Arts & Culture, UNESCO VR
-projects).
- Identify target audience: students, historians, tourists, locals.
-Expected Output:
- Problem canvas explaining why AR can preserve culture.
- Case studies of successful heritage digitization projects.
+/* Videos container */
+.video-container { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; }
 
-Level 2 – Ideation & Solution Design (4–5 Hours)
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .slideshow-container { max-width:90%; }
+  .caption { font-size:1rem; padding:8px; }
+}
 
-NextGen Summit 2.0 – The Hackathon DRKVSRIT
+@media (max-width: 768px) {
+  h1 { font-size:1.8rem; }
+  h2 { font-size:1.5rem; }
+  .video-container { flex-direction:column; align-items:center; }
+  video, iframe { width:90%; height:auto; }
+  .caption { font-size:0.9rem; padding:6px; }
+}
+</style>
+</head>
+<body>
 
-Department Of CSE Students Programming Club
-Objective: Create a blueprint for the AR experience.
-Team Tasks:
- Brainstorm ideas
- Select the most feasible solution and decide features
- Create wireframes or flowcharts
-
-Expected Output:
- Wireframes / mockups of AR experience (app or web-based).
- Tech stack proposal (ARCore/ARKit, Unity, WebAR, AI narration).
- Plan for community involvement (crowdsourced content or local guides).
+<h1>Indian Heritage Virtual Tour</h1>
 
-Level 3 – Prototype & Final Pitch (4–5 Hours)
-Objective: Build a simple AR demo and pitch it.
-Team Tasks:
- Create a prototype of at least one heritage monument/artifact in AR.
- Add metadata: description, story, and cultural significance.
- Show how users can interact (rotate, zoom, learn about history).
- Prepare final presentation to show impact on culture, tourism, and education.
-Expected Output:
- Working AR demo (on phone or web).
- Pitch deck explaining preservation value and scalability.
+<!-- Slideshow -->
+<section>
+<h2>Heritage Gallery</h2>
+<div class="slideshow-container">
+  <div class="mySlides fade">
+    <img src="tajmahal.jpg" alt="Taj Mahal">
+    <div class="caption">Taj Mahal – Symbol of Love</div>
+  </div>
+  <div class="mySlides fade">
+    <img src="konark.jpg" alt="Konark Sun Temple">
+    <div class="caption">Konark Sun Temple – UNESCO Heritage Site</div>
+  </div>
+  <div class="mySlides fade">
+    <img src="ajanta.jpg" alt="Ajanta Caves">
+    <div class="caption">Ajanta Caves – Ancient Buddhist Art</div>
+  </div>
+  <div class="mySlides fade">
+    <img src="hampi.jpg" alt="Hampi Chariot">
+    <div class="caption">Hampi – Stone Chariot</div>
+  </div>
+  <div class="mySlides fade">
+    <img src="mysore.jpg" alt="Mysore Palace">
+    <div class="caption">Mysore Palace – Royal Heritage</div>
+  </div>
+</div>
+</section>
 
-Expected Outcome:
- An AR platform that preserves Indian heritage digitally and educates people globally.
- Boost in virtual tourism and awareness of endangered monuments.
- Engagement of local artisans and storytellers for cultural sustainability.
- Increased interest among students and young audiences in history and culture.
+<!-- Videos Section -->
+<section>
+<h2>Cultural Videos</h2>
+<div class="video-container">
+  <video controls>
+    <source src="dance.mp4" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+  <iframe src="https://www.youtube.com/embed/wJx3yKUYl2M" title="Indian Heritage" frameborder="0" allowfullscreen></iframe>
+</div>
+</section>
+
+<script>
+// Slideshow logic
+let slideIndex = 0;
+showSlides();
+function showSlides() {
+  let slides = document.getElementsByClassName("mySlides");
+  for (let i=0;i<slides.length;i++){ slides[i].style.display="none"; }
+  slideIndex++;
+  if(slideIndex>slides.length){slideIndex=1;}
+  slides[slideIndex-1].style.display="block";
+  setTimeout(showSlides,4000);
+}
+</script>
+
+</body>
+</html>
+
+
+
